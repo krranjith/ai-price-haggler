@@ -1,0 +1,6 @@
+Flask==2.3.2
+openai
+python-dotenv
+flask-cors
+google-api-python-client
+google-auth
